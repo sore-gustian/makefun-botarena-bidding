@@ -1,0 +1,1 @@
+BotArena bidding: cost + 75% of surplus, picky early on surplus per capacity, seat 2 bids 1 lower
